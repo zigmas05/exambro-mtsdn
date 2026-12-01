@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CBT MTSDN Exam</string>
+    <string name="exam_url">https://laman.mtsdnexam.my.id/</string>
+    <string name="logout_url">https://laman.mtsdnexam.my.id/logout.php</string>
+</resources>

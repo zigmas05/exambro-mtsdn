@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ikon Perisai & Centang Ujian Resmi -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22L28,33v20c0,16.5 11.1,31.8 26,35.6c14.9,-3.8 26,-19.1 26,-35.6V33L54,22z" />
+    <path
+        android:fillColor="#1B8A5A"
+        android:pathData="M48.5,65.5L37.5,54.5l4.2,-4.2l6.8,6.8l17.8,-17.8l4.2,4.2L48.5,65.5z" />
+</vector>
