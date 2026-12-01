@@ -32,14 +32,12 @@
                 android:textSize="12sp"
                 android:textStyle="bold" />
 
-            <Button
+            <android.widget.Button
                 android:id="@+id/btnRefreshWeb"
                 android:layout_width="wrap_content"
-                android:layout_height="30dp"
+                android:layout_height="28dp"
                 android:layout_marginEnd="6dp"
-                android:backgroundTint="@color/primary_blue"
-                android:insetTop="0dp"
-                android:insetBottom="0dp"
+                android:background="@color/primary_blue"
                 android:minWidth="0dp"
                 android:minHeight="0dp"
                 android:paddingStart="10dp"
@@ -51,13 +49,11 @@
                 android:textColor="#FFFFFF"
                 android:textSize="11sp" />
 
-            <Button
+            <android.widget.Button
                 android:id="@+id/btnKeluarUjian"
                 android:layout_width="wrap_content"
-                android:layout_height="30dp"
-                android:backgroundTint="@color/danger_red"
-                android:insetTop="0dp"
-                android:insetBottom="0dp"
+                android:layout_height="28dp"
+                android:background="@color/danger_red"
                 android:minWidth="0dp"
                 android:minHeight="0dp"
                 android:paddingStart="12dp"
